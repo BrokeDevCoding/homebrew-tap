@@ -1,0 +1,8 @@
+name: probe-e
+on:
+  pull_request:
+jobs:
+  v:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo ok
