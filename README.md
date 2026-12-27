@@ -6,7 +6,7 @@ brew install tokentill                  # command-line app (macOS and Linux)
 brew install --cask tokentill-desktop   # desktop app (macOS)
 ```
 
-Update with `brew upgrade`. Both packages download the release from [BrokeDevCoding/tokentill](https://github.com/BrokeDevCoding/tokentill/releases) and verify it against the SHA-256 digest stored in this tap.
+Update with `brew upgrade`. If Homebrew asks you to trust the tap first, run `brew trust BrokeDevCoding/tap`. Both packages download the release from [BrokeDevCoding/tokentill](https://github.com/BrokeDevCoding/tokentill/releases) and verify it against the SHA-256 digest stored in this tap.
 
 The macOS app is ad hoc signed and not notarized. If macOS blocks it, Control-click **TokenTill** in Applications, choose **Open** and confirm. On Linux, desktop users can install the `.deb` from the release page.
 
