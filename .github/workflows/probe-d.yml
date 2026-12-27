@@ -1,0 +1,13 @@
+name: probe-d
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+
+permissions:
+  statuses: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo ok
