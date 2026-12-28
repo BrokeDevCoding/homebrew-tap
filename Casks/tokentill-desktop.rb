@@ -1,6 +1,6 @@
 cask "tokentill-desktop" do
-  version "0.1.0"
-  sha256 "dcfc983bd36f6ed026cf83663d0e2f98abd620d9050e9d672589b36d5de936c0"
+  version "0.2.0"
+  sha256 "a434a2899d1b37dd66d5eb2db203141e1eec9b906819f1068dcf78719e448c69"
 
   url "https://github.com/BrokeDevCoding/tokentill/releases/download/v#{version}/TokenTill-Desktop-#{version}-macOS-universal.zip",
       verified: "github.com/BrokeDevCoding/tokentill/"

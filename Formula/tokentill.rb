@@ -11,14 +11,14 @@ class Tokentill < Formula
   depends_on macos: :sequoia
 
   if OS.mac?
-    url "https://github.com/BrokeDevCoding/tokentill/releases/download/v0.1.0/tokentill-cli-0.1.0-macOS-universal.zip"
-    sha256 "5e5ce9a6ae51086fd7d5d6247877f246fed64bd133154bcf331f7680a80206f7"
+    url "https://github.com/BrokeDevCoding/tokentill/releases/download/v0.2.0/tokentill-cli-0.2.0-macOS-universal.zip"
+    sha256 "be5b7a4b926b20ed82ba5ebfdf87c21db1d96bbdd607e0700818b09dbcc80ff0"
   elsif Hardware::CPU.arm?
-    url "https://github.com/BrokeDevCoding/tokentill/releases/download/v0.1.0/tokentill-cli-0.1.0-linux-arm64.tar.gz"
-    sha256 "0201cce8f8b582a7bdfbb70071c885296e9b36b30e994f76ebed8ae89bde91b4"
+    url "https://github.com/BrokeDevCoding/tokentill/releases/download/v0.2.0/tokentill-cli-0.2.0-linux-arm64.tar.gz"
+    sha256 "07858ad3bca2c6833e2d135eb1b7126ddbd3adce77b68989fba4f1724a136873"
   else
-    url "https://github.com/BrokeDevCoding/tokentill/releases/download/v0.1.0/tokentill-cli-0.1.0-linux-amd64.tar.gz"
-    sha256 "cded0dcfbc7f22df4adf37c2211c1a3a7200beb0b6a6760ac4c33d4dcadb04db"
+    url "https://github.com/BrokeDevCoding/tokentill/releases/download/v0.2.0/tokentill-cli-0.2.0-linux-amd64.tar.gz"
+    sha256 "5ad5e96e4bcbb9e718b187bfba160e916f09f090f1000795e2251aca04bf77e4"
   end
 
   def install
